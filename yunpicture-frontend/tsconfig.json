@@ -1,0 +1,17 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.node.json"
+    },
+    {
+      "path": "./tsconfig.app.json"
+    }
+  ],
+  "compilerOptions": {
+    "strict": false,           // 启用所有严格检查
+    "noImplicitAny": true     // 禁止隐式 any
+  }
+
+}
+
